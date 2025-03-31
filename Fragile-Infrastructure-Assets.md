@@ -35,7 +35,8 @@ User Stories
 ## 2️⃣ :octocat: barrycumbie/sobieconference.org
 
 - https://github.com/barrycumbie/sobieconference.org
-- private (access upon request, but LM & JM have it) 
+- private (access upon request, but LM & JM have it)
+- it does have a public readme => https://barrycumbie.github.io/sobieconference.org/ 
 - Fall 2024 CIS 486 stuff
 - a ton of good code, just buried in branches and not deployed
 
