@@ -11,7 +11,7 @@
 - 3️⃣ :octocat: theSobie/sobieconference.org (public, "near production" front end code) 
 - 4️⃣ 
 
-### 1️⃣ :octocat: barrycumbie/sobie 
+## 1️⃣ :octocat: barrycumbie/sobie 
 
 - This repo is both obsolete & deprecated (meaning you don't need anything from it). 
 - This was Cumbie's very first take on the redesign from sometime in 2023
@@ -28,14 +28,14 @@ User Stories
 **As a** sobie admin **I want** to update conference details **So that** I can keep everyone up-to-date
 ```
 
-### 2️⃣ :octocat: barrycumbie/sobieconference.org
+## 2️⃣ :octocat: barrycumbie/sobieconference.org
 
 - https://github.com/barrycumbie/sobieconference.org
 - private (access upon request, but LM & JM have it) 
 - Fall 2024 CIS 486 stuff
 - a ton of good code, just buried in branches and not deployed
 
-### 3️⃣ 
+## 3️⃣ 
 
 - https://github.com/thesobie/sobieconference.org
 - public 
@@ -43,6 +43,10 @@ User Stories
 - this is "near production", very close to what is on sobie actual, yet not synced and likely slight fragmentation
 
 ⭐ ⭐ a good place to look at hardcoding/mocking front end data objects ⭐ ⭐ 
+
+⚠️ the code here turns off the link to the actual sobie controller that emails Dr. Malone. You must spin up a local sobieController app (:four:) to test this and make it run
+
+https://github.com/thesobie/sobieconference.org/blob/31b69c3bcbdb8fe1980563c1b5ad6a08ac1fb5f8/docs/scripts/sobie-register.js#L380-L382  
 
 ### sobieController.js 
 
