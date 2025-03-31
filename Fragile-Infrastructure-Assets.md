@@ -4,11 +4,14 @@
 
 
 
-## Inventory of Infrastructure Assets)
+## Inventory of Infrastructure Assets
 
-- :octocat: barrycumbie/sobie (private, deprecated) 
+- 1️⃣ :octocat: barrycumbie/sobie (private, deprecated) 
+- 2️⃣ :octocat: barrycumbie/sobieconference.org (private, fall 24 cis 486 dev stuff)
+- 3️⃣ :octocat: theSobie/sobieconference.org (public, "near production" front end code) 
+- 4️⃣ 
 
-### :octocat: barrycumbie/sobie 
+### 1️⃣ :octocat: barrycumbie/sobie 
 
 - This repo is both obsolete & deprecated (meaning you don't need anything from it). 
 - This was Cumbie's very first take on the redesign from sometime in 2023
@@ -25,6 +28,21 @@ User Stories
 **As a** sobie admin **I want** to update conference details **So that** I can keep everyone up-to-date
 ```
 
+### 2️⃣ :octocat: barrycumbie/sobieconference.org
+
+- https://github.com/barrycumbie/sobieconference.org
+- private (access upon request, but LM & JM have it) 
+- Fall 2024 CIS 486 stuff
+- a ton of good code, just buried in branches and not deployed
+
+### 3️⃣ 
+
+- https://github.com/thesobie/sobieconference.org
+- public 
+- all in `docs/` with an :octocat: pages test deploy
+- this is "near production", very close to what is on sobie actual, yet not synced and likely slight fragmentation
+
+⭐ ⭐ a good place to look at hardcoding/mocking front end data objects ⭐ ⭐ 
 
 ### sobieController.js 
 
