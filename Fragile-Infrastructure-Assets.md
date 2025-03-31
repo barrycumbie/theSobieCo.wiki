@@ -40,6 +40,26 @@ User Stories
 - Fall 2024 CIS 486 stuff
 - a ton of good code, just buried in branches and not deployed
 
+### some peeks into it 👀 
+
+**closed issues**
+
+<img width="564" alt="Screenshot 2025-03-31 at 10 15 33 AM" src="https://github.com/user-attachments/assets/8c3d4876-4ebf-4202-83fb-1612c9956edc" />
+
+**open issues**
+<img width="564" alt="Screenshot 2025-03-31 at 10 15 24 AM" src="https://github.com/user-attachments/assets/4381c67b-e2b6-4bb1-b906-e2d83b3344e0" />
+
+**branch madness**
+<img width="374" alt="Screenshot 2025-03-31 at 10 15 08 AM" src="https://github.com/user-attachments/assets/ebd8a458-c1b9-4080-be83-62f5a6581dec" />
+
+**dir structure**
+<img width="684" alt="Screenshot 2025-03-31 at 10 14 59 AM" src="https://github.com/user-attachments/assets/95abae5e-a38d-45c1-a6d9-ee7e6b6389a8" />
+
+
+
+
+
+
 ## 3️⃣ :octocat: theSobie/sobieconference.org (public, "near production" front end code) 
 
 - https://github.com/thesobie/sobieconference.org
@@ -269,3 +289,8 @@ and the dependencies in `package.json`:
   }
 ...
 ```
+
+and the **dir structure**
+
+<img width="880" alt="Screenshot 2025-03-31 at 10 13 59 AM" src="https://github.com/user-attachments/assets/d6156b97-fe7e-4f4d-beab-14eaccf36088" />
+
