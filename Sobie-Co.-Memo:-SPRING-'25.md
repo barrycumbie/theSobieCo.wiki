@@ -7,6 +7,7 @@
     * NAN / final (exempt for A) 
 
 ### Schedule
+
 Wk	Days
 12 	1/3
 13 	8/10
@@ -17,11 +18,11 @@ Wk	Days
 *short week
 
 ### Deliverables, remaining 
-
  
+20% product coding => dev LOVE
 * 20% product build, test, & deploying => dev MIKE
-
-Organizational Citizenship
 * 10% participation & attendance 
-Performance Review and Promotion Recommendation 
-* 10% final exam. => paper based content exam
+* 10% final exam. => paper based content exam => dev NAN (exempt for "A") 
+
+
+
