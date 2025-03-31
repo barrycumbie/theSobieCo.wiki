@@ -1,8 +1,29 @@
-## The Sobie Infrastructure Environment as of MARCH '25
+# The Sobie Infrastructure Environment as of MARCH '25
 
-### Overview 
+## Overview 
 
-### 
+
+
+## Inventory of Infrastructure Assets)
+
+- :octocat: barrycumbie/sobie (private, deprecated) 
+
+###:octocat: barrycumbie/sobie 
+
+- This repo is both obsolete & deprecated (meaning you don't need anything from it). 
+- This was Cumbie's very first take on the redesign from sometime in 2023
+- Of value was the `VINTAGE` branch which is a front-end "code scrape" (i.e., no backend .php stuff, if any was there, like the /admin.php page that let you see all the user data)
+
+⭐ ⭐ the `VINTAGE` branch is deleted and is now 👉🏼 :octocat: barrycumbi/theSobieCo branch 'sobie2023' ⭐ ⭐ 
+
+Here's some stuff of value, maybe
+
+```
+User Stories
+**As a** possible conference attendee **I want** to learn about the conference **So that** I can attend
+**As a** sobie author **I want** to submit to the conference **So that** I can share my research
+**As a** sobie admin **I want** to update conference details **So that** I can keep everyone up-to-date
+```
 
 
 ### sobieController.js 
