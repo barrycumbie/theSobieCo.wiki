@@ -22,9 +22,9 @@ from https://en.wikipedia.org/wiki/ITIL
 >Visible Ops is based on real-world experiences and best practices observed in high-performing IT organizations. The methodology comprises four phases, each focusing on critical aspects of IT operations management:
 
 > 1. **Stabilize the Patient and Modify First Response:** Establish control over existing operations by identifying and addressing the most critical issues. This phase aims to reduce unplanned work and bring stability to IT environments.
-> 1. Catch and Release, Find Fragile Artifacts: Identify and document fragile and critical components within the IT infrastructure. This phase involves mapping dependencies and understanding the impact of changes.
-> 1. Establish Repeatable Build Library: Create a library of standardized, repeatable processes and configurations. This phase focuses on ensuring consistency and reliability in IT operations.
-> 1. Enable Continuous Improvement: Implement mechanisms for ongoing monitoring, feedback, and improvement. This phase aims to embed a culture of continuous improvement within the IT organization.
+> 1. **Catch and Release, Find Fragile Artifacts:** Identify and document fragile and critical components within the IT infrastructure. This phase involves mapping dependencies and understanding the impact of changes.
+> 1. **Establish Repeatable Build Library:** Create a library of standardized, repeatable processes and configurations. This phase focuses on ensuring consistency and reliability in IT operations.
+> 1. **Enable Continuous Improvement: **Implement mechanisms for ongoing monitoring, feedback, and improvement. This phase aims to embed a culture of continuous improvement within the IT organization.
 
 both from https://ipservices.com/services/visible-ops/
 
