@@ -3,3 +3,181 @@
 ### Overview 
 
 ### 
+
+
+### sobieController.js 
+
+here is the "headless" backend code, on a paid Render instance, currently deployed as of APR '25. 
+
+```javascript
+
+require('dotenv').config()
+
+// Requirements
+const express = require('express')
+const app = express()
+const bodyParser = require('body-parser')
+const { ObjectId } = require('mongodb')
+const port = (process.env.PORT || 3000)
+const { MongoClient, ServerApiVersion } = require('mongodb');
+const cors = require('cors');
+const nodemailer = require('nodemailer');
+const uri = process.env.MONGO_URI;
+const nodemailerEmail = process.env.NODEMAILER_EMAIL;
+const nodemailerPass = process.env.NODEMAILER_PASS;
+const path = require('path');
+
+// CORS configuration
+const corsOptions = {
+  origin: '*', // Allow all origins
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'], // Allow all methods
+  allowedHeaders: ['Content-Type', 'Authorization'], // Allow these headers
+  credentials: true, // Allow cookies to be sent with requests
+  optionsSuccessStatus: 200 // For legacy browser support
+};
+
+// Nodemailer configuration
+const transporter = nodemailer.createTransport({
+  name: 'mail.sobieconference.org',
+  host: 'mail.sobieconference.org',
+  port: 465, //outgoing port 
+  secure: true, // use false for STARTTLS; true for SSL on port 465
+  auth: {
+    user: nodemailerEmail,
+    pass: nodemailerPass,
+  },
+  tls: {
+    rejectUnauthorized: false, //needed for sending via bluehost 
+  }
+});
+
+// Swagger configuration
+app.set('view engine', 'ejs');
+app.set('views', path.join(__dirname, 'views'));
+app.use(bodyParser.urlencoded({ extended: true }));
+app.use(express.static(__dirname + '/public'));
+app.use(cors(corsOptions));
+app.use(bodyParser.json());
+
+// Create a MongoClient with a MongoClientOptions object to set the Stable API version
+// const client = new MongoClient(uri, {
+//   serverApi: {
+//     version: ServerApiVersion.v1,
+//     strict: true,
+//     deprecationErrors: true,
+//   }
+// });
+
+// Setting MongoDB parameters
+// const db = client.db("test");
+// const registrations = db.collection("registrations");
+
+
+
+// // --- SECURED ENDPOINTS
+// app.get('/read', async (req, res) => {
+//   try {
+//     console.log('Accessing /read route');
+//     await client.connect(); // Connect to MongoDB
+//     console.log('Connected to MongoDB');
+    
+//     // Fetch data from the "registrations" collection
+//     let result = await db.collection("registrations").find({}).toArray();
+//     console.log('Fetched Data:', result);
+    
+//     // Render the 'read' template with data and a page title
+//     res.render('read', {
+//       registrantData: result,
+//       pageTitle: 'MongoDB Results' // Set a title for the page
+//     });
+//   } catch (error) {
+//     console.error('Error in /read route:', error);
+//     res.status(500).send("Internal Server Error"); // Send an error response
+//   } finally {
+//     await client.close(); // Ensure the connection is closed
+//   }
+// });
+
+// app.get('/profile/:id', async (req, res) => {
+//   const userId = req.params.id;
+//   await client.connect();
+//   let user = await client.db("test").collection("registrations").findOne({ _id: new ObjectId(userId) });
+//   if (user) {
+//     res.render('profile', {
+//       user: user,
+//       pageTitle: 'Profile - ' + user.firstName + ' ' + user.lastName
+//     });
+//   } else {
+//     res.send("User not found");
+//   }
+// });
+
+
+
+app.post('/register', async (req, res) => {
+  console.log('in register');
+  console.log('req.body: ', req.body.registrationData); 
+  console.log('req.body.email: ', req.body.emailBody); 
+  console.log('req.body.html: ', req.body.htmlBody); 
+
+  let register = req.body.registrationData;
+
+  // register.registrantName: ', ',
+  //   register.email: '',
+  //   register.firstSobie: '',
+  //   register.studentStatus: '',
+  //   register.student: [ [Object] ],
+  //   register.faculty: [ [Object] ],
+  //   register.hotel: '',
+  //  register. researchStatus: '',
+  //   register.submissionType: '',
+  //   register.title: '',
+  //   register.coauthors: '',
+  //   register.studentCollaboration: '',
+  //   register.collaborationPreference: '',
+  //   register.abstract: '',
+  //   register.area: '',
+  //   register.proceedings: '',
+  //   register.details: '
+
+  
+  try {
+   
+    // if (!register.email) {
+    //   console.log("Request Error", req.body.register);
+    //   return res.status(400).send("Bad Request");}
+    
+    const mailOptions = {
+      from: nodemailerEmail,
+      cc: `kdmalone@una.edu`, 
+      to: register.email,
+      subject: 'SOBIE \'25 Registration',
+      text: `${req.body.emailBody}
+`
+    };
+
+    // await registrations.insertOne(req.body);
+   
+    transporter.sendMail(mailOptions, function (error, info) {
+      if (error) {
+        console.error('Error:', error);
+        res.status(500).send("Failed to send email");
+      } else {
+        console.log('Email sent:', info.response);
+        res.json({success : req.body.emailBody, status : 200, info: info.response});
+      }
+    });
+ 
+  } catch (error) {
+    console.error('Error in /register:', error);
+    res.status(500).send("Internal Server Error");
+  } finally {
+      
+    // await client.close();
+  }
+});
+
+// Listen to the port from the environment or 5500
+app.listen(port, () => console.log(`Server is running...on ${port}`));
+
+```
