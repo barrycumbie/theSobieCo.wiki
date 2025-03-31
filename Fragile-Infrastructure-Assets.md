@@ -9,7 +9,11 @@
 - 1️⃣ :octocat: barrycumbie/sobie (private, deprecated) 
 - 2️⃣ :octocat: barrycumbie/sobieconference.org (private, fall 24 cis 486 dev stuff)
 - 3️⃣ :octocat: theSobie/sobieconference.org (public, "near production" front end code) 
-- 4️⃣ 
+- 4️⃣ :octocat: theSobie/sobieconference.org (private, PRODUCTION back end code to send email w/ `.env`) 
+
+const uri = process.env.MONGO_URI;
+const nodemailerEmail = process.env.NODEMAILER_EMAIL;
+const nodemailerPass = process.env.NODEMAILER_PASS;
 
 ## 1️⃣ :octocat: barrycumbie/sobie 
 
@@ -35,7 +39,7 @@ User Stories
 - Fall 2024 CIS 486 stuff
 - a ton of good code, just buried in branches and not deployed
 
-## 3️⃣ 
+## 3️⃣ :octocat: theSobie/sobieconference.org (public, "near production" front end code) 
 
 - https://github.com/thesobie/sobieconference.org
 - public 
@@ -48,9 +52,32 @@ User Stories
 
 https://github.com/thesobie/sobieconference.org/blob/31b69c3bcbdb8fe1980563c1b5ad6a08ac1fb5f8/docs/scripts/sobie-register.js#L380-L382  
 
-### sobieController.js 
+## :four: :octocat: theSobie/sobieconference.org 
 
-here is the "headless" backend code, on a paid Render instance, currently deployed as of APR '25. 
+- private
+- PRODUCTION back end code via paid Render instance, currently deployed in APR '25 
+- received front end register and sends email using a email credentials in the `.env`
+- Instead of `app.js` = > `sobieController.js` 
+- this is "headless", no `res.send` 
+ 
+To use locally, spin up your own `meen` app and include a test email (yours?) 
+
+```bash 
+const uri = process.env.MONGO_URI;
+const nodemailerEmail = process.env.NODEMAILER_EMAIL;
+const nodemailerPass = process.env.NODEMAILER_PASS;
+```
+
+note: all the `mongo` code is commented out so you don't have to worry about it but may need to put in a dummy value for that `MONGO_URI` variable. 
+
+sample `.env` for your local test app
+```bash
+MONGO_URI = 'dummy' 
+NODEMAILER_EMAIL = "yourTestEmail"
+NODEMAILER_PASS = "aHashOfYourEmailPassword"
+```
+
+`sobieController.js`
 
 ```javascript
 
@@ -192,7 +219,7 @@ app.post('/register', async (req, res) => {
     
     const mailOptions = {
       from: nodemailerEmail,
-      cc: `kdmalone@una.edu`, 
+      //cc: `kdmalone@una.edu`, <==commented out for test, but in your email to test out the CC: function 
       to: register.email,
       subject: 'SOBIE \'25 Registration',
       text: `${req.body.emailBody}
@@ -223,4 +250,21 @@ app.post('/register', async (req, res) => {
 // Listen to the port from the environment or 5500
 app.listen(port, () => console.log(`Server is running...on ${port}`));
 
+```
+
+and the dependencies in `package.json`: 
+
+```javascript 
+...
+"dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "mongodb": "^6.13.0",
+    "nodemailer": "^6.10.0",
+    "nodemon": "^3.1.9"
+  }
+...
 ```
