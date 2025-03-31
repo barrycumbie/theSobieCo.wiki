@@ -8,7 +8,7 @@
 
 - :octocat: barrycumbie/sobie (private, deprecated) 
 
-###:octocat: barrycumbie/sobie 
+### :octocat: barrycumbie/sobie 
 
 - This repo is both obsolete & deprecated (meaning you don't need anything from it). 
 - This was Cumbie's very first take on the redesign from sometime in 2023
@@ -18,7 +18,7 @@
 
 Here's some stuff of value, maybe
 
-```
+```markdown 
 User Stories
 **As a** possible conference attendee **I want** to learn about the conference **So that** I can attend
 **As a** sobie author **I want** to submit to the conference **So that** I can share my research
