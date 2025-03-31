@@ -7,11 +7,11 @@
 from: https://www.gartner.com/en/information-technology/glossary/it-governance
 
 ### ITIL 
-ITIL (previously and also known as Information Technology Infrastructure Library) is a framework with a set of practices (previously processes) for IT activities such as [IT service management](https://en.wikipedia.org/wiki/IT_service_management) (ITSM) and [IT asset management](https://en.wikipedia.org/wiki/IT_asset_management) (ITAM) that focus on aligning IT services with the needs of the business.
+> ITIL (previously and also known as Information Technology Infrastructure Library) is a framework with a set of practices (previously processes) for IT activities such as [IT service management](https://en.wikipedia.org/wiki/IT_service_management) (ITSM) and [IT asset management](https://en.wikipedia.org/wiki/IT_asset_management) (ITAM) that focus on aligning IT services with the needs of the business.
+
+> ITIL describes best practices, including processes, procedures, tasks, and checklists which are neither organization-specific nor technology-specific. It is designed to allow organizations to establish a baseline and can be used to demonstrate compliance and to measure improvements.
 
 from https://en.wikipedia.org/wiki/ITIL
-
-ITIL describes best practices, including processes, procedures, tasks, and checklists which are neither organization-specific nor technology-specific. It is designed to allow organizations to establish a baseline and can be used to demonstrate compliance and to measure improvements.
 
 ### VisibleOps
 
