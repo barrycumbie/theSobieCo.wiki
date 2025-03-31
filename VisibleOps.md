@@ -34,9 +34,11 @@ both from https://ipservices.com/services/visible-ops/
 
 from https://www.computerworld.com/article/1725198/an-introduction-to-visible-ops.html 
 
+### In a Service Schematic 
 
 <img width="713" alt="Screenshot 2025-03-31 at 8 42 02 AM" src="https://github.com/user-attachments/assets/5471153f-5e7a-495b-95fd-540f58279ec2" />
 
+### Phases
 
 <img width="851" alt="Screenshot 2025-03-31 at 8 42 20 AM" src="https://github.com/user-attachments/assets/b719695b-f051-41fb-9990-851be514f067" />
 
