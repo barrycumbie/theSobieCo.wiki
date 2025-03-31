@@ -1,4 +1,6 @@
 
+⚠️ ⭐ Please refrain from using the ACTUAL Sobie website to test registration. See 🐝 wiki 🔍 'fragile' and look for :four: to create a local test area 
+
 ### Overview
 * Nine more meetings
 * 3 more deliverables
