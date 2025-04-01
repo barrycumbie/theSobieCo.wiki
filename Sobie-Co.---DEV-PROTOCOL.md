@@ -11,8 +11,8 @@ Following our SPRING CORPORATE RETREAT, Sobie Dev Co. is attempting to **codify*
 * For more, see the wiki/ State of SOBIE, MARCH '25
 
 ## Our Infrastructure/Process
+<img width="549" alt="Screenshot 2025-04-01 at 10 56 40 AM" src="https://github.com/user-attachments/assets/eed41aec-f4bb-4d75-aa8e-6619a22bc821" />
 
-![sobieCoHardened 2 Medium](https://github.com/user-attachments/assets/0b945d8a-de21-46d8-b56b-24dab420943b)
 
 
 
