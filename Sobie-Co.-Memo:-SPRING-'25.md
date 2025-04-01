@@ -22,7 +22,6 @@ Wk	Days
 ```
 
 ### Deliverables, remaining 
- 
 * 20% product coding => dev LOVE
 * 20% product build, test, & deploying => dev MIKE
 * 10% participation & attendance 
