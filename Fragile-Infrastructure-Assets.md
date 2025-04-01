@@ -10,6 +10,7 @@
 - 2️⃣ :octocat: barrycumbie/sobieconference.org (private, fall 24 cis 486 dev stuff)
 - 3️⃣ :octocat: theSobie/sobieconference.org (public, "near production" front end code) 
 - 4️⃣ :octocat: theSobie/sobieconference.org (private, PRODUCTION back end code to send email w/ `.env`) 
+- :five: https://sobieconference.org on bluehost (I have a domain we can mimic, test on) 
 
 const uri = process.env.MONGO_URI;
 const nodemailerEmail = process.env.NODEMAILER_EMAIL;
@@ -294,3 +295,7 @@ and the **dir structure**
 
 <img width="880" alt="Screenshot 2025-03-31 at 10 13 59 AM" src="https://github.com/user-attachments/assets/d6156b97-fe7e-4f4d-beab-14eaccf36088" />
 
+## :five: sobieconference.org 
+
+- aka `live` `production` `actual` 
+- on bluehost, good ol' ftp 
