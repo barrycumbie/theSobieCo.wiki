@@ -4,9 +4,20 @@ Following our SPRING CORPORATE RETREAT, Sobie Dev Co. is attempting to **codify*
 
 >YAR. Yet another repository (for the joke, 🦆 yaml) 
 
-**guiding principles: ** Agile, SCRUM, DevOps, ITIL/VisibleOps, CMM.
+**guiding principles:** Agile, SCRUM, DevOps, ITIL/VisibleOps, CMM.
+
+***
 
 ## Our hardened/codified Infrastructure/Process
+
+**dev rules **
+1. no test, battering sobie actual 
+1. comm w/Quan vía MS TEAMS (but capture knowledge...issue, dev-love pkg)
+1. your dev: 
+  1. `fork` `issue` `branch` `pr` `merge` 
+  1. red to green 
+  1. when ready: stand up with sr. to pr into this repo
+
 <img width="549" alt="Screenshot 2025-04-01 at 10 56 40 AM" src="https://github.com/user-attachments/assets/eed41aec-f4bb-4d75-aa8e-6619a22bc821" />
 
 ## Lay of the Land (dev king)
@@ -27,8 +38,3 @@ Following our SPRING CORPORATE RETREAT, Sobie Dev Co. is attempting to **codify*
 🎓 nav/ flow, https://comp-econ.com/ 
 
 ￼
-
-
-
-
-
