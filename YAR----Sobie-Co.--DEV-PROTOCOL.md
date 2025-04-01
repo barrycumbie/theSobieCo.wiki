@@ -2,6 +2,8 @@
 
 Following our SPRING CORPORATE RETREAT, Sobie Dev Co. is attempting to **codify** its development processes & practices and **harden** its infrastructure.
 
+>YAR. Yet another repository (for the joke, 🦆 yaml) 
+
 **guiding principles: ** Agile, SCRUM, DevOps, ITIL/VisibleOps, CMM.
 
 ## Our hardened/codified Infrastructure/Process
