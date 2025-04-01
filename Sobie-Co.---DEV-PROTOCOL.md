@@ -10,6 +10,9 @@ Following our SPRING CORPORATE RETREAT, Sobie Dev Co. is attempting to **codify*
 * Their reports led to the creation of this singular & central DEV platform (this repo) replete with "just a few" EPIC issues, this Wiki for capturing artifacts & knowledge, and the DEV PROTOCOLS described herein. 
 * For more, see the wiki/ State of SOBIE, MARCH '25
 
-## 
+## Our Infrastructure/Process
+
+![sobieCoHardened 2 Medium](https://github.com/user-attachments/assets/0b945d8a-de21-46d8-b56b-24dab420943b)
+
 
 
