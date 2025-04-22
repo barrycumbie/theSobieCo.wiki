@@ -10,7 +10,8 @@ Following our SPRING CORPORATE RETREAT, Sobie Dev Co. is attempting to **codify*
 
 ## Our hardened/codified Infrastructure/Process
 
-**dev rules **
+**dev rules**
+
 1. no test, battering sobie actual 
 1. comm w/Quan vía MS TEAMS (but capture knowledge...issue, dev-love pkg)
 1. your dev: 
